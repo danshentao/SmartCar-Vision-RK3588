@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.rknn
+*.onnx
+*.log
+core
+core.*
+build*/
+*.bak*
