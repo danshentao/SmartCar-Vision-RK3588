@@ -33,10 +33,10 @@ flowchart LR
 
 ## 在开发板上检查环境
 
-使用 Linux、Python 3、NumPy、OpenCV 和与开发板驱动匹配的 RKNN Toolkit Lite2。运行前准备好共享内存图像源 `shm_ar_video` 及串口设备。仓库提供上位机源码和 OCR 字典，模型权重、检测类别表、采集进程和下位机固件需另行准备。
+使用 Linux、Python 3、NumPy、OpenCV 和与开发板驱动匹配的 RKNN Toolkit Lite2。运行前准备好共享内存图像源 `shm_ar_video` 及串口设备。仓库包含上位机源码、OCR 字典、16 个模型文件和检测类别表。可在仓库根目录运行 `sha256sum -c SHA256SUMS` 核对模型和类别表。采集进程与下位机固件需另行准备。
 
 1. 按 [检测配置](myproject_python/model_runtime_config.py) 设置检测模型和匹配的 `coco.names`。
-2. 将对应的 OCR 模型放入 [PP-OCRv6 模型目录](Give-YT-OCR-PP-OCRv6-tiny-det-small-rec-rknn210/models)，保留与识别模型匹配的字典。
+2. 使用仓库中已提供的 [PP-OCRv6 模型目录](Give-YT-OCR-PP-OCRv6-tiny-det-small-rec-rknn210/models)，保留与识别模型匹配的字典。
 3. 在运行环境中设置 `QIANFAN_API_KEY`。从仓库根目录执行以下命令查看参数。
 
 ```bash
